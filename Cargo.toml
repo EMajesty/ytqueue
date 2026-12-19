@@ -1,0 +1,12 @@
+[package]
+name = "ytqueue"
+version = "0.1.0"
+edition = "2024"
+description = "Terminal queue manager for running yt-dlp in parallel with ratatui"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+crossterm = { version = "0.28", features = ["event-stream"] }
+futures = "0.3"
+ratatui = "0.29"
+tokio = { version = "1", features = ["full"] }
